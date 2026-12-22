@@ -79,12 +79,35 @@ I'm a final-year Computer Science and Engineering student at **United Internatio
 
 ## Featured Projects
 
+### AI Research & Agent Systems
+
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [tool-observation](https://github.com/Atik203/tool-observation) · [Live](https://tool-observation.vercel.app) | Pre-registered causal study of how wrong tool results affect LLM-agent decisions — detection, silent propagation, and recovery across 3 models, with an open Zenodo dataset. | Python, vLLM, PyTorch, Next.js |
+| [energy-optimal-rag](https://github.com/Atik203/energy-optimal-rag) · [Live](https://energy-optimal-rag-web.vercel.app) | Measures GPU energy per correct answer against retrieval depth in RAG and tests whether an interior depth can replace the retriever ceiling under a preregistered accuracy margin. | Python, BM25, Ollama, NVML, Next.js |
+| [HaluRISC](https://github.com/Atik203/HaluRISC) · [Live](https://halurisc.vercel.app/) | Calibrated, explainable hallucination-risk scoring for LLM outputs with XGBoost, SHAP explanations, and a conversational dashboard. | Python, XGBoost, SHAP, FastAPI, Next.js |
+| [TrustCal](https://github.com/Atik203/trustcal) · [Live](https://trustcal-fydp.vercel.app) | FYDP system that re-weights multi-agent scientific debate with evidence-grounded trust scores to reduce sycophantic consensus; includes benchmark, thesis, and manuscript. | Python, vLLM, React, Vite |
+| [IntentGate](https://github.com/Atik203/IntentGate) | Model-agnostic action-gate middleware that derives an intent contract from the user request and scores proposed tool calls before execution. | Python, LLM agents, InjecAgent, MCPTox |
+
+### Full-Stack Products
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [RigBd](https://github.com/Atik203/rigbd) · [Live](https://rigbd-web.vercel.app/) | Single-vendor tech shop and custom PC builder with an AI Build Advisor (English, Bangla, or Banglish) and a deterministic RigCheck compatibility engine; Stripe and cash on delivery. | Next.js, Express, TypeScript, Supabase, OpenAI, Stripe |
 | [ScholarFlow](https://github.com/Atik203/Scholar-Flow) · [Live](https://scholar-flow-ai.vercel.app/) | Research collaboration SaaS with semantic paper search, shared libraries, and PDF annotations. | Next.js, Express, TypeScript, PostgreSQL, pgvector |
 | [GradPlanner](https://github.com/Atik203/GradPlanner) · [Live](https://gradplanner-bd.vercel.app/) | Helps STEM applicants compare graduate programs, funding, and application deadlines. | Next.js, Express, TypeScript, Prisma, PostgreSQL |
-| [HaluRISC](https://github.com/Atik203/HaluRISC) · [Live](https://halurisc.vercel.app/) | Explainable ML framework for analyzing and calibrating hallucination risk in LLM outputs. | Python, FastAPI, PyTorch, scikit-learn |
 | [MotoServe](https://github.com/Atik203/MotoServe) · [Live](https://motoserve-web.vercel.app/) | Workshop booking and dispatch platform with automated status workflows and payments. | Next.js, FastAPI, TypeScript, PostgreSQL |
+| [AI/ML Roadmap Tracker](https://github.com/Atik203/ai-ml-roadmap-tracker) · [Live](https://ai-ml-roadmap-tracker.vercel.app) | Day-by-day 32-week AI/ML engineering roadmap with 1,066 tasks, lab notebooks, spaced-repetition tracking, and cross-device sync. | Next.js, TypeScript, Supabase, Prisma |
+
+### Desktop, Native & Local-First Tools
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Okkhor](https://github.com/Atik203/okkhor) · [Releases](https://github.com/Atik203/okkhor/releases) | Local-first Bengali/English input engine for Windows with inline Bangla preedit, on-device Smriti personalization, and AI kept off the keystroke path. | Rust, Win32, Tauri, React |
+| [OpenCalc Android](https://github.com/Atik203/OpenCalc-Android) · [Live](https://opencalc-android.vercel.app) | OpenCalc 991-EX packaged as an offline native Android calculator with native haptics, in-app settings, and a verified GitHub updater. | Capacitor 9, Android, Java, TypeScript |
+| [Resume Studio](https://github.com/Atik203/Resume-Studio) | Local-first resume/CV editor for Windows that compiles real PDFs with local TeX Live and includes an optional local ML assistant. | Next.js, TypeScript, IndexedDB, TeX Live, FastAPI |
+
+**More projects:** [FloodGuard](https://github.com/Atik203/Flood-Guard) (IoT flood detection with ESP32, Raspberry Pi 5, and ML) · [Framesmith](https://github.com/Atik203/framesmith) (local-first, human-reviewed video production workbench, WIP) · [AI Algorithm Simulator](https://github.com/Atik203/AI-Algorithm-Simulator) · [VocabPrep](https://github.com/Atik203/VocabPrep) · [Tailwind CSS Components](https://github.com/Atik203/tailwindcss-components)
 
 <p align="center">
   <a href="https://www.atikurrahaman.site/">Explore more projects on my portfolio →</a>
